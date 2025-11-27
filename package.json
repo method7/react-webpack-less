@@ -31,7 +31,7 @@
     "uglifyjs-webpack-plugin": "^2.2.0",
     "webpack": "^4.41.0",
     "webpack-cli": "^3.3.9",
-    "webpack-dev-server": "^3.8.1",
+    "webpack-dev-server": "^5.2.2",
     "webpack-merge": "^4.2.2"
   },
   "dependencies": {
@@ -46,7 +46,7 @@
     "react-aria-modal": "^4.0.0",
     "react-dom": "^16.9.0",
     "react-router-dom": "^5.0.1",
-    "react-scripts": "^3.1.1",
+    "react-scripts": "^5.0.1",
     "react-transition-group": "^4.3.0",
     "style-loader": "^1.0.0",
     "use-react-router": "^1.0.7"
